@@ -1,0 +1,1 @@
+la prospective-action : renouveler le participatif dans la réflexion territoriale  
