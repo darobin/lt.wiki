@@ -11,3 +11,5 @@ Chair: @darobin.
 * Benjamin Loveluck — Le libéralisme informationnel
 * Elliot Lepers — L'architecture de participation
 * Robin Berjon — Hypothèse: le rôle de la structure des réseaux (introduction à la théorie des réseau, rôle des réseaux Small World, exemples: Facebook, Twitter, Wikipedia, Liquid Democracy)
+
+[Proposition]* Stephane Juguet — Dépasser la sclérose de la concertation dans les projets urbains / territoriaux
